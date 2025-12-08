@@ -27,7 +27,7 @@ public class Fixdepositnib2
             double principal = sc.nextDouble();
             if (principal < mindeposit ) {
                 System.out.println("Deposit must be at least Rs. 1000.");
-                continue;
+                break;
             }
 
         
@@ -35,7 +35,7 @@ public class Fixdepositnib2
             int years = sc.nextInt();
             if (years <= 0 || years > maxyears) {
                 System.out.println("Duration must be between 1 and 5 years.");
-                continue;
+                break;
             }
 
             
@@ -43,7 +43,7 @@ public class Fixdepositnib2
             double rate = sc.nextDouble();
             if (rate < 8 || rate > 12) {
                 System.out.println("Interest rate must be between 8% and 12%.");
-                continue;
+                break;
             }
 
             
