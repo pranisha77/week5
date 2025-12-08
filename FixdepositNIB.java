@@ -20,19 +20,19 @@ public class FixdepositNIB
             double principal = sc.nextDouble();
             if (principal < min_deposit) {
                 System.out.println("Deposit must be at least Rs. 1000.");
-                continue;
+                break;
             }
              System.out.print("Enter duration in years (max 5): ");
             int years = sc.nextInt();
             if (years > max_years  || years <= 0) {
                 System.out.println("Duration must be between 1 and 5 years.");
-                continue;
+                break;
             }
             System.out.print("Enter annual interest rate (8% to 12%): ");
             double rate = sc.nextDouble();
             if (rate < 8 || rate > 12) {
                 System.out.println("Interest rate must be between 8% and 12%.");
-                continue;
+                break;
 
             }
             int months = years * 12;
